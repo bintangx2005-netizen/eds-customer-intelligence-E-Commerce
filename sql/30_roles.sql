@@ -1,4 +1,4 @@
--- Tata kelola di dalam database: tiga peran dengan hak akses berbeda (bagian 7 dokumen desain).
+-- Tata kelola di dalam database: tiga peran dengan hak akses berbeda (bagian 9-11 dokumen desain).
 -- Kata sandi di bawah hanya untuk demo; ubah lewat variabel lingkungan EDS_*_PASSWORD.
 DO $$
 BEGIN
