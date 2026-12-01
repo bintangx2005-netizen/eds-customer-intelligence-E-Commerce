@@ -51,6 +51,10 @@ streamlit run dashboard/app.py
 
 Ganti lewat env `EDS_ANALYST_PASSWORD`, `EDS_STEWARD_PASSWORD`, `EDS_ENGINEER_PASSWORD`. Kata sandi bawaan hanya untuk demo lokal.
 
+## Dokumentasi
+
+Proposal, Dokumen Desain Sistem, dan kamus data ada di folder `docs/` (`data_dictionary.md` menjelaskan tiap tabel dan kolom di `dw`).
+
 ## Menjalankan pengujian
 
 ```
@@ -63,5 +67,5 @@ python -m pytest -q
 - Analisis teks memakai leksikon bahasa Portugis, bukan model ML; akurasinya terbatas dan divalidasi terhadap rating bintang di laporan akhir.
 - Skor U3 dan V4 dihitung per baris pada `raw` tetapi per kode pos pada tahap bersih, jadi perbandingan sebelum/sesudah keduanya tidak setara langsung.
 - Pengukuran "sesudah" dilakukan pada tabel `staging` yang menjadi sumber `dw`.
-- Pengujian otomatis memakai PostgreSQL lokal dan fixture kecil; konfigurasi Docker belum diuji di lingkungan pengembangan kami selain lewat panduan ini.
+- Pengujian otomatis memakai PostgreSQL lokal dan fixture kecil. Alur Docker Compose (`db`, `etl`, `dashboard`) sudah dijalankan penuh pada data asli di Windows dengan Docker Desktop.
 - Data Olist berlisensi CC BY-NC-SA 4.0; Open-Meteo gratis untuk non-komersial.
