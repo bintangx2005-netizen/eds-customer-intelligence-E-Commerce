@@ -40,7 +40,7 @@ def weather_dir(tmp_path_factory):
 def pg_uri():
     import pgserver
 
-    pgdata = tempfile.mkdtemp(prefix="pg", dir="/tmp")
+    pgdata = tempfile.mkdtemp(prefix="pg")
     server = pgserver.get_server(pgdata, cleanup_mode="stop")
     yield server.get_uri().replace("postgresql://", "postgresql+psycopg2://", 1)
     server.cleanup()
